@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 
 # JFSD_SDP - Harvest Haven
 
@@ -61,10 +60,3 @@ Instead, it will copy all the configuration files and the transitive dependencie
 ## Contributing
 
 If you would like to contribute to this project, please fork the repository and submit a pull request with your changes.
-
-## License
-
-This project is licensed under the MIT License.
-=======
-# JFSD
->>>>>>> aa821e2c4dc18527d437a033d7fe0bc0daeff444
